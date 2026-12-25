@@ -23,7 +23,7 @@
     "links": {
       "image": "https://staticdelivery.nexusmods.com/mods/1704/images/112590/112590-1764892877-589382340.png",
       "readme": "https://lorerim.com/",
-      "download": "https://authored-files.wabbajack.org/LoreRim.wabbajack_d5fee026-f440-4221-a27c-aa2bf8b2e9be",
+      "download": "https://authored-files.wabbajack.org/LoreRim.wabbajack_cf593381-5fd4-4770-bafd-c410e78e1ddc",
       "machineURL": "LoreRim",
       "discordURL": "https://discord.gg/bungalo",
       "websiteURL": "https://lorerim.com/",
@@ -35,17 +35,17 @@
       }
     },
     "download_metadata": {
-      "Hash": "4FE7T7FcWzg=",
-      "Size": 4937218137,
+      "Hash": "e7s0U679afw=",
+      "Size": 6299766276,
       "NumberOfArchives": 4521,
-      "SizeOfArchives": 245059183339,
-      "NumberOfInstalledFiles": 432787,
-      "SizeOfInstalledFiles": 340664413550,
-      "TotalSize": 585723596889
+      "SizeOfArchives": 245609908423,
+      "NumberOfInstalledFiles": 465401,
+      "SizeOfInstalledFiles": 346742149005,
+      "TotalSize": 592352057428
     },
     "version": "6.0.0",
     "dateCreated": "1970-01-01T00:00:00Z",
-    "dateUpdated": "2026-12-25T02:24:52.2302908Z",
+    "dateUpdated": "2026-12-25T13:22:42.2224434Z",
     "repositoryName": ""
   }
 ]
